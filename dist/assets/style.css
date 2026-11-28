@@ -148,3 +148,28 @@ body:has(.tt-adventure) > footer { max-width:1240px; }
 .ibudgetpro-ai-page .screenshots img {
   box-shadow: 0 14px 32px #08050d66;
 }
+
+.app-card-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  max-inline-size: 25rem;
+  margin-block-start: 10px;
+}
+
+.app-card-actions .button {
+  display: grid;
+  place-items: center;
+  min-block-size: 3.25rem;
+  margin: 0;
+  padding: 6px 12px;
+  line-height: 1.15;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .app-card-actions {
+    grid-template-columns: minmax(0, 1fr);
+    max-inline-size: none;
+  }
+}
