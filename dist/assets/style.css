@@ -150,6 +150,8 @@ body:has(.tt-adventure) > footer { max-width:1240px; }
 }
 
 .app-card-actions {
+  --action-background: #2258b5;
+  --action-color: #fff;
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 10px;
@@ -157,7 +159,25 @@ body:has(.tt-adventure) > footer { max-width:1240px; }
   margin-block-start: 10px;
 }
 
+@media (prefers-color-scheme: dark) {
+  .app-card-actions {
+    --action-background: #3971cf;
+  }
+}
+
+.treasure-card .app-card-actions {
+  --action-background: #c99a2e;
+  --action-color: #1b1406;
+}
+
+.loveball-card .app-card-actions {
+  --action-background: #773c6c;
+}
+
 .app-card-actions .button {
+  background: var(--action-background);
+  color: var(--action-color);
+  box-shadow: none;
   display: grid;
   place-items: center;
   min-block-size: 3.25rem;
