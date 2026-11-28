@@ -124,3 +124,27 @@ body:has(.tt-adventure) > footer { max-width:1240px; }
   .tt-scene img, .tt-orbit i { animation:none; }
   .tt-screens img { transition:none; }
 }
+
+/* iBudgetProAi product palette */
+.ibudgetpro-ai-page {
+  color-scheme: dark;
+  --bg: #100e19;
+  --ink: #fff5f7;
+  --muted: #e4d3e2;
+  --panel: #201829;
+  --line: #624259;
+  --blue: #ffc0d5;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 2% 0%, #62223e 0%, transparent 62%) top left / 100% 55rem no-repeat,
+    radial-gradient(ellipse at 100% 19%, #392856 0%, transparent 58%) top right / 100% 70rem no-repeat,
+    linear-gradient(165deg, #1c1326, var(--bg) 70%);
+}
+
+.ibudgetpro-ai-page .expense-features article {
+  background: linear-gradient(145deg, #2e2036, var(--panel) 75%);
+}
+
+.ibudgetpro-ai-page .screenshots img {
+  box-shadow: 0 14px 32px #08050d66;
+}
