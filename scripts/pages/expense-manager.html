@@ -1,11 +1,17 @@
 <main id="main">
-  <section class="intro">
-    <a class="back" href="@/">All apps</a>
-    <div class="eyebrow">iBudgetPro</div>
-    <h1>Your household finances at a glance.</h1>
-    <p class="lead">Keep your budgets, expenses, receipts, and savings in one place. See what came in, what went out, and how much you have left.</p>
-    {{APP_STORE_ACTION}}
-    <a class="button secondary" href="mailto:netanelvision@gmail.com?subject=iBudgetPro%20Support">Contact support</a>
+  <section class="intro expense-product-hero">
+    <div>
+      <nav class="language-switch expense-language-switch" aria-label="Page language">
+        <a href="@/expense-manager/" hreflang="en" aria-current="page">English</a>
+        <a href="@/expense-manager/he/" lang="he" hreflang="he">עברית</a>
+      </nav>
+      <div class="eyebrow">iBudgetPro</div>
+      <h1>Your household finances at a glance.</h1>
+      <p class="lead">Keep your budgets, expenses, receipts, and savings in one place. See what came in, what went out, and how much you have left.</p>
+      {{APP_STORE_ACTION}}
+      <a class="button secondary" href="mailto:netanelvision@gmail.com?subject=iBudgetPro%20Support">Contact support</a>
+    </div>
+    <img class="expense-product-icon" src="@/assets/expense-manager/icon.png" width="1024" height="1024" alt="">
   </section>
 
   <section class="features expense-features" aria-label="Features">
@@ -46,12 +52,12 @@
   <section aria-labelledby="expense-manager-screenshots">
     <h2 id="expense-manager-screenshots">A look inside the app</h2>
     <div class="screenshots">
-      <a href="@/assets/expense-manager/screen-1.jpg"><img loading="lazy" src="@/assets/expense-manager/screen-1.jpg" width="640" height="1385" alt="Budget overview"></a>
-      <a href="@/assets/expense-manager/screen-2.jpg"><img loading="lazy" src="@/assets/expense-manager/screen-2.jpg" width="640" height="1385" alt="Spending limits by category"></a>
-      <a href="@/assets/expense-manager/screen-3.jpg"><img loading="lazy" src="@/assets/expense-manager/screen-3.jpg" width="640" height="1385" alt="Savings tracking"></a>
-      <a href="@/assets/expense-manager/screen-4.jpg"><img loading="lazy" src="@/assets/expense-manager/screen-4.jpg" width="640" height="1385" alt="Adding a transaction"></a>
-      <a href="@/assets/expense-manager/screen-5.jpg"><img loading="lazy" src="@/assets/expense-manager/screen-5.jpg" width="640" height="1385" alt="Advanced transaction search"></a>
-      <a href="@/assets/expense-manager/screen-7.jpg"><img loading="lazy" src="@/assets/expense-manager/screen-7.jpg" width="640" height="1385" alt="Currency conversion"></a>
+      <a href="@/assets/expense-manager/en/overview.jpg"><img loading="lazy" src="@/assets/expense-manager/en/overview.jpg" width="640" height="1385" alt="Budget overview"></a>
+      <a href="@/assets/expense-manager/en/limits.jpg"><img loading="lazy" src="@/assets/expense-manager/en/limits.jpg" width="640" height="1385" alt="Spending limits by category"></a>
+      <a href="@/assets/expense-manager/en/savings.jpg"><img loading="lazy" src="@/assets/expense-manager/en/savings.jpg" width="640" height="1385" alt="Savings tracking"></a>
+      <a href="@/assets/expense-manager/en/receipts.jpg"><img loading="lazy" src="@/assets/expense-manager/en/receipts.jpg" width="640" height="1385" alt="Transactions and receipts"></a>
+      <a href="@/assets/expense-manager/en/reports.jpg"><img loading="lazy" src="@/assets/expense-manager/en/reports.jpg" width="640" height="1385" alt="Budget reports"></a>
+      <a href="@/assets/expense-manager/en/currency.jpg"><img loading="lazy" src="@/assets/expense-manager/en/currency.jpg" width="640" height="1385" alt="Currency conversion"></a>
     </div>
   </section>
 

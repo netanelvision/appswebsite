@@ -193,3 +193,64 @@ body:has(.tt-adventure) > footer { max-width:1240px; }
     max-inline-size: none;
   }
 }
+
+/* iBudgetPro product pages */
+.expense-manager-page {
+  color-scheme: dark;
+  --bg: #1c0c24;
+  --ink: #fff8f7;
+  --muted: #ecd7e6;
+  --panel: #33152f;
+  --line: #70425f;
+  --blue: #ffd193;
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 84% 0%, #650f48 0%, transparent 58%) top / 100% 54rem no-repeat,
+    var(--bg);
+}
+.expense-manager-page .expense-product-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: clamp(24px, 5vw, 72px);
+  max-width: none;
+}
+.expense-product-icon {
+  display: block;
+  width: clamp(112px, 19vw, 218px);
+  height: auto;
+  border-radius: 24%;
+  box-shadow: 0 0 55px #f6516840;
+}
+.expense-manager-page .expense-language-switch {
+  margin-block-end: 24px;
+}
+.expense-manager-page .button {
+  background: #ff9b79;
+  color: #32111e;
+}
+.expense-manager-page .button.secondary {
+  background: transparent;
+  color: var(--blue);
+}
+.expense-manager-page .expense-features article {
+  background: linear-gradient(145deg, #401936, var(--panel));
+}
+.expense-manager-page .screenshots img {
+  box-shadow: 0 12px 26px #10081780;
+}
+.expense-manager-page .note {
+  border-inline-start: 3px solid var(--blue);
+  border-inline-end: 0;
+}
+.expense-manager-page[dir="rtl"] .note {
+  border-left: 0;
+}
+@media (max-width: 650px) {
+  .expense-manager-page .expense-product-hero {
+    grid-template-columns: 1fr;
+  }
+  .expense-product-icon {
+    grid-row: 1;
+  }
+}
